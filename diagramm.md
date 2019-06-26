@@ -1,1 +1,0 @@
-https://github.com/samiusik/TestGuru/blob/wiki/Untitled%20Diagram.drawio
